@@ -4,7 +4,7 @@ This wiki is intended to give you more information on the mod than the descripti
 
 **You can find the available wiki pages on the right sidebar!**
 
-Make sure to follow the [Troubleshooting](Server-Admins/Troubleshooting) steps if you have any problems.
+Make sure to follow the [Troubleshooting](Troubleshooting) steps if you have any problems.
 
 
 ### Links

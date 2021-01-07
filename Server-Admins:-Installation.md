@@ -6,12 +6,12 @@ Open the downloaded zip file with a tool of your choice (on Windows you can just
 
 Do not rename the folder in any way!
 
-![fivepdaudio-resources](uploads/c23ab2528093c3af04fd9733fdc95826/fivepdaudio-resources.png)
+![fivepdaudio-resources](https://gitlab.pbogi.com/bogi/fivepdaudio/-/wikis/uploads/c23ab2528093c3af04fd9733fdc95826/fivepdaudio-resources.png)
 
 **3. Add "start fivepdaudio" to your server.cfg (without the quotation marks)**
 
 The start-order does not matter for this resource.
 
-![fivepdaudio-servercfg](uploads/daf667ef4d33a7713f90cac2f062fdbf/fivepdaudio-servercfg.png)
+![fivepdaudio-servercfg](https://gitlab.pbogi.com/bogi/fivepdaudio/-/wikis/uploads/daf667ef4d33a7713f90cac2f062fdbf/fivepdaudio-servercfg.png)
 
 **4. Restart the server**

@@ -60,25 +60,4 @@ script:fivepdaudio Stopped playing audio
 [Send a bug report](#send-a-bug-report) with a detailed description of your issue. Include any error message and also the debug messages you get!
 
 ## Send a bug report
-[Send me a message on GPM](https://gtapolicemods.com/index.php?/profile/9089-bogi/) and use the following template.
-* Include as much information as possible but at least the information gathered in the previous steps.
-* You can attach screenshots, videos or any other media containing helpful information
->>>
-FiveM Artifact Version: \
-FivePD Version: \
-FivePD Audio Version: \
-I followed every step on the Troubleshooting Wiki Page: \
-Short Description: \
-Error message(s) (if any): \
-\
-\
-\
-Debug output (if any): \
-\
-\
-\
-Detailed description: \
-\
-\
-\
->>>
+Create an issue here: [https://github.com/PBogi/FivePDAudio/issues](https://github.com/PBogi/FivePDAudio/issues)
